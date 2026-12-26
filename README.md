@@ -19,7 +19,7 @@ The project is organized using a **Feature-First architecture** with **Cubit** (
 
 ### 🔐 Authentication & Email OTP Verification
 
-* User registration (`POST /api/auth/register`) with automatic 4-digit OTP email verification.
+* User registration (`POST /api/auth/register`) with automatic 6-digit OTP email verification.
 * Dedicated 4-digit OTP verification screen (`POST /api/auth/verify-email`) with auto-focus, paste support, and a 45-second resend cooldown (`POST /api/auth/resend-otp`).
 * User login (`POST /api/auth/login`) with automatic redirect to OTP verification if the account email is unverified.
 * Token persistence (`accessToken`, `refreshToken`, `expiresAtUtc`) with automatic token refresh (`POST /api/auth/refresh-token`) and profile loading (`GET /api/auth/me`).
