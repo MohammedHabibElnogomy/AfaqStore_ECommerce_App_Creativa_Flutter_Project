@@ -1,0 +1,170 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Methods — Afaq Store Noire</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'surface': '#121016',
+            'surface-container-low': '#18151E',
+            'surface-container': '#1F1B26',
+            'surface-container-high': '#282331',
+            'on-surface': '#F8F7FA',
+            'on-surface-variant': '#B5AFC4',
+            'outline-variant': '#352F42',
+            'primary': '#9333EA',
+            'on-primary': '#FFFFFF',
+            'coral': '#D13B34',
+            'coral-light': '#FF8A7A',
+            'violet': '#7E22CE',
+            'violet-light': '#C084FC',
+            'amber-star': '#FBBF24',
+          },
+          fontFamily: {
+            'headline': ['"Outfit"', 'sans-serif'],
+            'body': ['"Hanken Grotesk"', 'sans-serif'],
+          },
+          fontSize: {
+            'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.4px', fontWeight: '700' }],
+            'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+            'body-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+            'body-sm': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+            'label-lg': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+          },
+          borderRadius: {
+            'sm': '10px',
+            'md': '14px',
+            'lg': '18px',
+            'xl': '24px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '12px',
+            'gutter-lg': '16px',
+            'gutter-xl': '20px',
+            'section': '24px',
+            'page-margin': '16px',
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-violet/30 selection:text-on-surface">
+  <div class="relative min-h-[884px] w-full max-w-md mx-auto bg-surface flex flex-col overflow-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <div class="pointer-events-none absolute -top-24 -left-16 w-72 h-72 rounded-full bg-coral/15 blur-3xl"></div>
+    <div class="pointer-events-none absolute -top-20 -right-16 w-72 h-72 rounded-full bg-violet/20 blur-3xl"></div>
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-20 px-page-margin pt-gutter-lg pb-gutter-md bg-surface/95 flex items-center justify-between border-b border-outline-variant">
+      <a href="../storehub-profile-noire/StoreHubProfileNoire.html" aria-label="Back to Profile" class="w-10 h-10 rounded-full bg-surface-container border border-outline-variant flex items-center justify-center text-on-surface hover:bg-surface-container-high">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+      </a>
+      <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Payment Methods</h1>
+      <div class="w-10"></div>
+    </header>
+
+    <main class="relative z-10 flex-1 px-page-margin pt-gutter-xl pb-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Saved Cards -->
+      <section aria-label="Saved cards" class="flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Saved Cards</h2>
+
+        <!-- Primary Gradient Card -->
+        <article class="rounded-xl bg-primary bg-gradient-to-br from-coral to-violet p-gutter-xl flex flex-col gap-gutter-lg text-on-primary">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md tracking-wide">VISA</span>
+            <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-surface/25 text-on-primary font-body text-label-sm">Default</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md tracking-widest tabular-nums">•••• •••• •••• 4821</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <div class="flex flex-col">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary">Cardholder</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-primary">Alex Rivera</span>
+            </div>
+            <div class="flex flex-col items-end">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary">Expires</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-primary tabular-nums">08/28</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Secondary Card -->
+        <article class="rounded-lg bg-surface-container border border-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <div class="w-11 h-11 rounded-md bg-surface-container-high border border-outline-variant flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[22px] text-coral-light" aria-hidden="true">credit_card</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface tabular-nums truncate">Mastercard •••• 9104</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">Expires 11/27</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-high border border-outline-variant font-body text-label-sm text-on-surface hover:border-violet-light">
+              <span data-design-text-token="label-sm">Set Default</span>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Digital Wallets -->
+      <section aria-label="Digital wallets" class="flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Digital Wallets</h2>
+
+        <div class="rounded-lg bg-surface-container border border-outline-variant divide-y divide-outline-variant overflow-hidden">
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[22px] text-violet-light" aria-hidden="true">account_balance_wallet</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Afaq Pay Wallet</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">Balance: $125.00</span>
+              </div>
+            </div>
+            <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-violet/20 text-violet-light font-body text-label-sm">Active</span>
+          </div>
+
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[22px] text-on-surface-variant" aria-hidden="true">contactless</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Apple Pay</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Express checkout</span>
+              </div>
+            </div>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-violet-light">Connected</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Sticky Add Card CTA -->
+    <div class="sticky bottom-0 z-20 px-page-margin pt-gutter-md pb-gutter-lg bg-surface/95 border-t border-outline-variant">
+      <a href="../storehub-add-card-noire/StoreHubAddCardNoire.html" class="w-full py-gutter-md px-gutter-xl rounded-full bg-primary bg-gradient-to-r from-coral to-violet text-on-primary font-headline text-title-md flex items-center justify-center gap-gutter-sm transition-transform active:scale-95">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+        <span data-design-text-token="title-md">Add New Card</span>
+      </a>
+    </div>
+
+  </div>
+
+
+</body></html>
