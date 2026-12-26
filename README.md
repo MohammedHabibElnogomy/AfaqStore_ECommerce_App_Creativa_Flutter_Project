@@ -19,7 +19,7 @@ The project is organized using a **Feature-First architecture** with **Cubit** (
 
 ### 🔐 Authentication & Email OTP Verification
 
-* User registration (`POST /api/auth/register`) with automatic 4-digit OTP email verification.
+* User registration (`POST /api/auth/register`) with automatic 6-digit OTP email verification.
 * Dedicated 4-digit OTP verification screen (`POST /api/auth/verify-email`) with auto-focus, paste support, and a 45-second resend cooldown (`POST /api/auth/resend-otp`).
 * User login (`POST /api/auth/login`) with automatic redirect to OTP verification if the account email is unverified.
 * Token persistence (`accessToken`, `refreshToken`, `expiresAtUtc`) with automatic token refresh (`POST /api/auth/refresh-token`) and profile loading (`GET /api/auth/me`).
@@ -271,4 +271,4 @@ Shared UI components and the **Noire Coral-Violet** design system are centralize
 
 ## 📌 Conclusion
 
-**Afaq Store** demonstrates a complete Flutter E-Commerce application built with a clean **Feature-First Architecture**, real **REST API authentication with 4-digit OTP verification**, **Cubit** state management, **Dio** networking, and a cohesive **Noire Coral-Violet** UI.
+**Afaq Store** demonstrates a complete Flutter E-Commerce application built with a clean **Feature-First Architecture**, real **REST API authentication with 6-digit OTP verification**, **Cubit** state management, **Dio** networking, and a cohesive **Noire Coral-Violet** UI.
