@@ -271,4 +271,4 @@ Shared UI components and the **Noire Coral-Violet** design system are centralize
 
 ## 📌 Conclusion
 
-**Afaq Store** demonstrates a complete Flutter E-Commerce application built with a clean **Feature-First Architecture**, real **REST API authentication with 4-digit OTP verification**, **Cubit** state management, **Dio** networking, and a cohesive **Noire Coral-Violet** UI.
+**Afaq Store** demonstrates a complete Flutter E-Commerce application built with a clean **Feature-First Architecture**, real **REST API authentication with 6-digit OTP verification**, **Cubit** state management, **Dio** networking, and a cohesive **Noire Coral-Violet** UI.
