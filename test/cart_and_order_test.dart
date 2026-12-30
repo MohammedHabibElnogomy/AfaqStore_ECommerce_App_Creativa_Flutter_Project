@@ -1,9 +1,9 @@
 // test/cart_and_order_test.dart
 import 'package:flutter_test/flutter_test.dart';
-import 'package:store_hub/data/models/cart_item_model.dart';
-import 'package:store_hub/data/models/product_model.dart';
-import 'package:store_hub/features/cart/cubit/cart_cubit.dart';
-import 'package:store_hub/features/orders/cubit/order_cubit.dart';
+import 'package:afaqstore/data/models/cart_item_model.dart';
+import 'package:afaqstore/data/models/product_model.dart';
+import 'package:afaqstore/features/cart/cubit/cart_cubit.dart';
+import 'package:afaqstore/features/orders/cubit/order_cubit.dart';
 
 void main() {
   group('Cart & Order Cubit Tests', () {

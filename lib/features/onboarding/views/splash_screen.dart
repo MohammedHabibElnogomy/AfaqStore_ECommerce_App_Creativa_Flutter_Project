@@ -5,12 +5,14 @@ import 'package:google_fonts/google_fonts.dart';
 import '../../../app/main_shell.dart';
 import '../../../core/constants/app_colors.dart';
 import '../../../core/constants/app_strings.dart';
+import '../../../core/utils/shared_prefs_helper.dart';
 import '../../../core/widgets/custom_button.dart';
 import '../../../core/widgets/noire_widgets.dart';
 import '../../auth/cubit/auth_cubit.dart';
 import '../../auth/cubit/auth_state.dart';
 import '../../auth/views/login_screen.dart';
 import '../../auth/views/otp_verification_screen.dart';
+import 'onboarding_screen.dart';
 
 /// Animated splash screen matching `newui/splash_screen_noire`.
 /// Startup routing logic is unchanged:
@@ -110,8 +112,10 @@ class _SplashScreenState extends State<SplashScreen>
             ),
           );
         } else if (state is AuthUnauthenticated) {
-          Navigator.of(context)
-              .pushReplacement(_fadeRoute(const LoginScreen()));
+          final target = SharedPrefsHelper.hasSeenOnboarding
+              ? const LoginScreen()
+              : const OnboardingScreen();
+          Navigator.of(context).pushReplacement(_fadeRoute(target));
         }
       },
       child: Scaffold(

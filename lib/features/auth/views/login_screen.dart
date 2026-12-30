@@ -2,8 +2,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:google_fonts/google_fonts.dart';
+import '../../../app/main_shell.dart';
 import '../../../core/constants/app_colors.dart';
 import '../../../core/constants/app_strings.dart';
+import '../../../core/utils/shared_prefs_helper.dart';
 import '../../../core/widgets/custom_button.dart';
 import '../../../core/widgets/custom_text_field.dart';
 import '../../../core/widgets/noire_widgets.dart';
@@ -93,10 +95,11 @@ class _LoginScreenState extends State<LoginScreen>
               ),
             );
           } else if (state is AuthAuthenticated) {
+            final target = SharedPrefsHelper.hasSeenOnboarding
+                ? const MainShell()
+                : const OnboardingScreen(goToMainShell: true);
             Navigator.of(context).pushAndRemoveUntil(
-              MaterialPageRoute(
-                builder: (_) => const OnboardingScreen(goToMainShell: true),
-              ),
+              MaterialPageRoute(builder: (_) => target),
               (route) => false,
             );
           } else if (state is AuthError) {
